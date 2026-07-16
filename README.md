@@ -1,3 +1,5 @@
+![Computer Networking](https://cdn.noyonrahman.com/uploads/Covers/computer-networking.png)
+
 # Computer Networking
 
 ### Big Picture
